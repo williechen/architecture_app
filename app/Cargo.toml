@@ -1,0 +1,76 @@
+[package]
+name = "architecture_app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# A
+anyhow = "1.0"
+
+askama = { version = "0.15", features = ["full"] }
+
+axum = { version = "0.8", features = ["macros", "multipart", "ws"] }
+axum-valid = "0.24"
+# B
+base64 = "0.22"
+# C
+chrono = { version = "0.4", features = ["serde"] }
+
+config = { version = "0.15", features = ["toml"] }
+# D
+# E
+# F
+futures = "0.3"
+# G
+# H
+http-body-util = "0.1"
+# I
+# J
+jsonwebtoken = { version = "10.2", features = ["rust_crypto"] }
+# K
+# L
+lettre = "0.11"
+# M
+# N
+# O
+# P
+# Q
+# R
+russh = "0.56"
+russh-sftp = "2.1"
+# S
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+sql_derives = { path = "../sql_derives" }
+
+sqlx = { version = "0.8", features = [
+    "runtime-tokio",
+    "sqlite",
+    "macros",
+    "derive",
+    "chrono",
+] }
+# T
+thiserror = "2.0"
+
+tokio = { version = "1.40", features = ["full"] }
+tokio-cron-scheduler = "0.15"
+
+tower = "0.5"
+tower-http = { version = "0.6", features = ["full"] }
+tower-sessions = "0.14"
+
+tracing = "0.1"
+tracing-appender = "0.2"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+# U
+utoipa = "5.4.0"
+utoipa-swagger-ui = { version = "9.0", features = ["axum"] }
+# V
+validator = { version = "0.20", features = ["derive"] }
+# W
+# X
+xid = "1.1"
+# Y
+# Z
