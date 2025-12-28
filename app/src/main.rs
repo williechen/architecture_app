@@ -4,5 +4,5 @@ async fn main() {
         "Current dir: {}",
         std::env::current_dir().unwrap().display()
     );
-    architecture::run_app().await;
+    architecture_app::run_app().await;
 }
